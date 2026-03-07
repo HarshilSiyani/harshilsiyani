@@ -1,6 +1,6 @@
 # Harshil Siyani
 
-**Lead AI Developer** · News Corp Australia · Canberra, AU
+**Lead AI Developer - Editorial Innovation** · News Corp Australia · Canberra, AU
 
 I build production AI systems that run without a developer
 babysitting them. My work sits between technical architecture
