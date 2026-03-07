@@ -16,7 +16,7 @@ I'm full-stack when I need to be. If something needs to go from idea to deployed
 
 ### Talks
 
-- AI Engineer Melbourne 2026 — Agent confirmation bias in multi-agent pipelines
+- Google Developer Canberra DevFest - Automation vs Autonomy Agents (Nov 2025)
 - Google Developer Conference Melbourne 2024 — Rapid MVP Development with AI
 - GDG ANU 2026 — Live multi-agent build with Google ADK
 - Technical contributor to ABC News and News Corp national coverage
