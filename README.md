@@ -1,26 +1,11 @@
 # Harshil Siyani
 
-**AI Developer** · News Corp Australia · Canberra, AU
+**Head of Editorial Agentic AI** · News Corp Australia · Canberra, AU
 
-I tend to be the person who gets called in when something doesn't exist yet and nobody's sure if it can. Most of my work starts with a vague problem, and I build until there's something real enough to make a decision on.
+I lead a small team building agentic AI for the newsroom, and I'm still hands-on: multi-agent systems that hold 95% run reliability, RAG pipelines, and working out which architecture actually fits the problem.
 
-Right now that looks like multi-agent systems, RAG pipelines, and figuring out which AI architecture actually fits the problem — not just which one is trending. I've done this at News Corp building a document processing pipeline from scratch (11 iterations and counting), as a solo technical advisor rebuilding a client's failing AI system on Neo4j Graph RAG, and through shipping [PromptPerf.dev](https://promptperf.dev) — an LLM eval tool that picked up 127+ users without any marketing.
+**Stack:** Python, TypeScript, Google ADK, Vertex AI, RAG & Graph RAG, Neo4j, Next.js, AWS, Google Cloud
 
-I'm full-stack when I need to be. If something needs to go from idea to deployed product and I'm the only one in the room, that's fine.
+**Talks:** GDG ANU 2026 · DevFest Canberra 2025 · Google Developer Conference Melbourne 2024
 
-### What I work with
-
-**AI:** Multi-agent orchestration, Google ADK, Vertex AI, RAG & Graph RAG, Neo4j, LLM evaluation, structured outputs, prompt engineering
-
-**Everything else:** Python, TypeScript, React, Next.js, Node.js, Laravel, Django, AWS, Google Cloud, Docker
-
-### Talks
-
-- Google Developer Canberra DevFest - Automation vs Autonomy Agents (Nov 2025)
-- Google Developer Conference Melbourne 2024 — Rapid MVP Development with AI
-- GDG ANU 2026 — Live multi-agent build with Google ADK
-- Technical contributor to ABC News and News Corp national coverage
-
----
-
-[harshilsiyani.com](https://harshilsiyani.com) · [linkedin.com/in/hsiyani](https://linkedin.com/in/hsiyani) · harshil@siyani.ai
+More on [LinkedIn](https://linkedin.com/in/hsiyani) · [harshilsiyani.com](https://harshilsiyani.com)
