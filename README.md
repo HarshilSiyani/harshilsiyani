@@ -4,13 +4,13 @@
 
 I'm the person who gets called in when something doesn't exist yet and nobody's sure if it can.
 
-My superpower is getting from idea to proof, fast. I sit with editors or execs, work out what they actually need, and get a working prototype in front of them. Then I measure it, in time saved, money saved and early ROI, so the decision to build, buy or drop it rests on real numbers. When it's worth building, I lead the engineers and developers who take it to scale.
+My superpower is getting from idea to proof, fast. I work out what editors or execs actually need, then build v1 myself: a working version real people can use, so we can measure what it's worth in time saved, money saved and early ROI. Those numbers decide whether we build it properly, buy something or drop it. When it's worth building, I lead the engineers and developers who take it to scale.
 
-Grew up in Kenya, studied in Melbourne, now based in Canberra. I started with a Le Wagon bootcamp before finishing an IT degree at La Trobe, and I still learn best by building.
+I've been a software developer since 2020: web apps, payment systems, production platforms on AWS and an AR telehealth prototype, all before moving into AI. I started with a Le Wagon bootcamp and an IT degree at La Trobe, and I still learn best by building.
 
 **Into:** multi-agent systems, RAG, and which AI architecture actually fits the problem, not just which one is trending.
 
-**Stack:** Python, TypeScript, Google ADK, Vertex AI, RAG & Graph RAG, Neo4j, Next.js, AWS, Google Cloud
+**Stack:** Python, TypeScript, Google ADK, Vertex AI, RAG & Graph RAG, Neo4j, React, Next.js, Django, Laravel, AWS, Google Cloud
 
 **Talks:** GDG ANU 2026 · DevFest Canberra 2025 · Google Developer Conference Melbourne 2024
 
